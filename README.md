@@ -1,6 +1,6 @@
 # Roy McFarland
 
-> I'm a lawyer who runs a law firm's operations and builds its software. It's a fun combination, and it works.
+> I'm a lawyer who runs a law firm's operations and builds its software. It's a fun combination.
 
 I'm Director of Operations at [Fusion Legal & Tax](https://fusiontaxlaw.com), a Denver firm where legal, tax, and bookkeeping live under one roof. I also run [Brightline Labs](https://brightline.io), my AI studio, which is merging with Fusion to become its consulting arm.
 
