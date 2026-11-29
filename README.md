@@ -1,97 +1,75 @@
 # Roy McFarland
 
-> I spent 15 years on the buying end of enterprise SaaS. Most of it was too big, too slow, and built for everyone instead of for the work in front of my operators. Modern agentic tools changed the equation, so I went back to writing the code myself.
+> I'm a lawyer who runs a law firm's operations and builds its software. It's a fun combination, and it works.
 
-Applied AI implementation leader. Operator-builder. 3x founder, 4x exit operator. Named inventor on patent PCT/US2016/053346.
+I'm Director of Operations at [Fusion Legal & Tax](https://fusiontaxlaw.com), a Denver firm where legal, tax, and bookkeeping live under one roof. I also run [Brightline Labs](https://brightline.io), my AI studio, which is merging with Fusion to become its consulting arm.
 
-I run [**Brightline Labs**](https://brightline.io), an applied AI software studio building lightweight, fit-for-purpose tools for the operational workflows enterprise SaaS does not handle well.
+I spent 15 years buying software that was too big for the job. Then the tools got good enough for one person who knows the work to build the right-sized kind. So I do.
 
-## By the numbers
+## What's running right now
 
-- **6 products shipped in 5 months** across production scheduling, AI job search, agent auditability, task orchestration, decision-support, and open-source utilities
-- **11 years on npm** — `recollie` first published in 2015, modernized to v2.0.0 in 2026 (the gap is the point)
-- **4 exits across 4 distinct models** — services-firm sale, $20M IPO on CSE, PE platform acquisition, mid-market rollup
-- **112 repositories total**, 7 worth featuring (below)
+Four months in at Fusion, inquiries are up 200%, we reply in one business day instead of three, and legal-services revenue is up 70%. Three things I built did a lot of that work:
 
-## Where my work sits
-
-- Applied AI implementation
-- Enterprise workflow automation
-- Production scheduling and inventory planning
-- Open-source LLM agent observability, replay, and auditability
-- Domain-specific internal tools for operators
-- Agentic development workflows with independent verification
+- **[Margot](https://margot.tax)**, our AI intake assistant. No forms. People tell her what's going on in their own words, and she gets it to the right person at the firm. She was built around the professional-conduct rules on legal advertising, shares the prospective-client notice before the chat begins, and never gives legal advice. Behind the scenes she runs the firm's CRM. A 77-case adversarial test suite, scored by an independent judge, has to pass before she ships.
+- **[fusiontaxlaw.com](https://fusiontaxlaw.com)**, rebuilt from scratch in English and Spanish.
+- **[The Fine Print](https://fusiontaxlaw.com/blog)**, the firm's blog. It researches a topic and drafts an article every weekday. Then a second, independent AI checks every citation and claim against the original source. Anything that doesn't pass goes to a human editor, not to the website.
 
 ## Featured work
 
-| Project | What it is | Stack | Status / License |
-| --- | --- | --- | --- |
-| [CPG Production Scheduler](https://cpgscheduler.com) | Full-stack production scheduling and inventory planning for CPG manufacturers; running daily at a real facility | TypeScript · Next.js 15 · Drizzle · MySQL/TiDB | Private · Commercializing |
-| [LLM Workbench](https://llmworkbench.io) | Model-agnostic control plane that turns each LLM agent run into a tamper-evident, replayable bundle you can inspect, fork, and audit; five packages on npm, live no-signup demo | TypeScript monorepo · MCP · Vercel AI SDK · React | Public · MIT · [npm](https://www.npmjs.com/org/llm-workbench) |
-| [Atlas](https://jobfinder.guru) | AI-powered job search with LLM-based relevance scoring and a feedback-learning loop · [▶ 90-sec demo](#see-atlas-in-action) | TypeScript · Next.js · OpenAI API | Private · Commercializing |
-| [Atlas Beta Bug Reporter](https://brightlinebugs.com) | Authenticated bug-inbox companion to Atlas — deliberately framework-free | Node.js 20+ · Postgres · Vercel Cron · Resend | Public · MIT |
-| [Workflow Blueprint](https://workflowblueprint.io) | Invite-gated agentic task workspace with a key-authenticated external API | Next.js · Prisma · Postgres | Public · PolyForm Noncommercial 1.0.0 |
-| [Agentic Daily Digest](https://roymcfarland.news) | Daily decision-support agent that consumes Workflow Blueprint's API and live news RSS | Next.js · Vercel Cron · Resend · Redis/Upstash | Public · PolyForm Noncommercial 1.0.0 |
-| [Builder & Verifier Agent Handoff](https://worksmithlabs.com) | Open-source three-LLM methodology: advisor plans, builder ships, verifier reviews before merge | Markdown · TypeScript · Python | Public · MIT |
-| [recollie](https://www.npmjs.com/package/recollie) | Dependency-free Node.js client for public US recall APIs · maintained across an 11-year version gap | Node 18+ · TypeScript declarations · zero dependencies | Public · MIT · [npm](https://www.npmjs.com/package/recollie) |
+| Project | What it is | Stack | Status |
+|---|---|---|---|
+| **[Margot](https://margot.tax)** | AI intake assistant and CRM for a law and tax firm, built around the legal advertising rules | TypeScript · Next.js 16 · Postgres (Neon) · Clerk · Resend · OpenRouter | Private · Live at margot.tax |
+| **[Fusion site + The Fine Print](https://fusiontaxlaw.com)** | Bilingual firm website with a research, write, and verify publishing pipeline | TypeScript · Next.js 16 · Supabase · Claude and OpenAI APIs | Private · Live |
+| **[LLM Workbench](https://llmworkbench.io)** | Receipts for AI agents. Every run becomes a signed, replayable record you can inspect, fork, and audit. Five packages on npm and a live demo with no sign-up | TypeScript monorepo · MCP · Vercel AI SDK · React | Public · MIT · [npm](https://www.npmjs.com/org/llm-workbench) |
+| **[CPG Production Scheduler](https://cpgscheduler.com)** | Production planning for consumer goods makers. Runs daily on a manufacturing floor, where it cut weekly planning from about three hours to about fifteen minutes | TypeScript · Next.js | Private |
+| **[Builder & Verifier Agent Handoff](https://worksmithlabs.com)** | A playbook for shipping software with AI agents: one plans, one builds, one reviews before anything merges | Markdown · TypeScript · Python | Public · MIT |
+| **[Atlas](https://jobfinder.guru)** | A job search assistant that learns what you like and scores every opening for you | TypeScript · Next.js · OpenAI API | Private |
+| **[Atlas Beta Bug Reporter](https://brightlinebugs.com)** | The feedback desk for Atlas, deliberately framework-free | Node.js · Postgres · Vercel Cron · Resend | Public · MIT |
+| **[Workflow Blueprint](https://workflowblueprint.io)** | My task-planning workspace, with a key-protected API my other tools plug into | Next.js · Prisma · Postgres | Public · PolyForm Noncommercial |
+| **[Agentic Daily Digest](https://roymcfarland.news)** | A morning briefing that writes itself from nine news beats | Next.js · Vercel Cron · Resend · Redis | Public · PolyForm Noncommercial |
+| **[recollie](https://www.npmjs.com/package/recollie)** | A tiny, dependency-free library for searching US product recalls. First shipped in 2015, rebuilt in 2026 | Node 18+ · zero dependencies | Public · MIT · npm |
 
-The most commercially useful vertical products stay private; the public repos are methodology, infrastructure, companion apps, and open-source utilities — now led by LLM Workbench, open-sourced under MIT and published to npm. The pattern is deliberate: ship the domain-specific products private, open-source the infrastructure around them.
+The pattern is deliberate. The products built for one firm or one factory stay private. The methods and infrastructure around them are open source.
 
 ## See Atlas in action
 
-A 90-second walkthrough of the LLM relevance scoring and feedback loop:
+A 90-second walkthrough of how Atlas scores openings and learns from feedback:
 
 https://github.com/user-attachments/assets/a6457689-59ed-4c00-849e-778c2701c39c
 
-## Why this work, and why now
-
-The useful pattern in my background is not "executive learns to code."
-
-I wrote JavaScript before the current AI wave, published an npm package in 2015, and came back to software because agentic tooling changed what one domain expert can ship. The real edge is that I have lived inside the workflows I now automate — production planning, purchasing, compliance, inventory control, sales operations, executive reporting, and cross-functional operating cadence.
-
-My best software ideas usually start with a sentence I heard, said, or muttered as an operator:
-
-> There has to be a lighter way to do this.
-
-## Operating background
-
-Before Brightline, I led or founded four businesses to exit across four different models:
-
-- **Carbon Chemistry (managing director, 2022–2023)** — specialty-chemicals turnaround; sold to Linde via mid-market rollup
-- **Flor Americas (founder & MD, 2019–2022)** — biotech innovation consultancy across 7 countries, $0 → $10M+ peak revenue; sold to a Miami-based PE platform
-- **PLUS Products (co-founder & COO, 2015–2018)** — regulated CPG manufacturer from concept to IPO on the CSE (CSE:PLUS); $20M raise at ~$100M valuation; named inventor on PCT/US2016/053346
-- **Brightacre Law (founder, 2010–2014)** — professional services firm scaled to 16 attorneys across 3 offices; sold to a national firm
-
-I have run P&Ls, scaled multi-state and multi-country manufacturing, led facility buildouts, implemented ERP / CRM / MRP, raised capital, executed acquisitions, and worked through the operating reality that software is supposed to help.
-
 ## How I build
 
-- Domain model before interface polish
-- Typed data contracts and explicit validation at every boundary
-- Observability for LLM calls and agent behavior, not vibes
-- Human-reviewable AI workflows; independent verification before merge
-- Lightweight where it can be, framework-free where it should be
-- Tools operators can trust on a Monday morning at 7 a.m.
+- Start with how the work really happens, then design the screen
+- Typed data contracts and validation at every boundary
+- A second, independent check before anything an AI wrote goes live
+- A human can always see what the model saw, what it did, and who approved it
+- Small where it can be, framework-free where it should be
+- Tools a busy professional can trust at 7 a.m. on a Monday
+
+## The longer story
+
+I've built and exited four companies, four different ways.
+
+- Founded a law firm, grew it to 16 attorneys across three offices, and sold it to a national firm.
+- Co-founded PLUS and helped take it public on the Canadian Securities Exchange (CSE:PLUS) at a ~$100M market cap. Named inventor on PCT/US2016/053346.
+- Founded Flor Americas, a biotech consultancy, grew it across 7 countries, and sold it to private equity.
+- Led the turnaround of Carbon Chemistry, a specialty chemicals business, and its sale to Linde.
+
+I also published my first npm package in 2015. The new AI tools didn't teach me to code. They just made me a lot faster.
 
 ## Stack
 
 - **Languages:** TypeScript · JavaScript · Python
-- **Frontend:** Next.js (App Router) · React · HTML / CSS
-- **Backend & data:** Node.js · Prisma · Drizzle · Postgres · MySQL/TiDB · Redis/Upstash
-- **AI / agents:** OpenAI API · MCP (Model Context Protocol) · open-source LLM control plane (LLM Workbench) · custom feedback-learning loops · three-LLM advisor/builder/verifier pipeline
-- **Infra & delivery:** Vercel · Vercel Cron · Resend · GitHub Actions
-- **Tooling:** Cursor · Codex · Claude Code
+- **Frontend:** Next.js (App Router) · React
+- **Backend and data:** Node.js · Postgres (Neon, Supabase) · Prisma · Redis
+- **AI and agents:** Claude and OpenAI APIs · OpenRouter · MCP · adversarial evals with an independent judge · writer and checker pipelines
+- **Delivery:** Vercel · GitHub Actions · Resend · Clerk
 
-## Ask me about
+## Say hello
 
-- Production scheduling built from scratch in Next.js
-- Open-sourcing an LLM control plane and making it genuinely installable
-- The 11-year gap between `recollie` v1 and v2
-- Why "lightweight and fit-for-purpose" beats "configurable and comprehensive" almost every time
-- Running a three-LLM advisor / builder / verifier pipeline as a real software-delivery process
+If you help run a law, tax, or accounting firm and you're curious what AI can really do for a small practice, I love comparing notes.
 
-## Connect
-
-- LinkedIn — [linkedin.com/in/roymcfarland](https://www.linkedin.com/in/roymcfarland)
-- npm — [npmjs.com/~roymcfarland](https://www.npmjs.com/~roymcfarland)
-- Email — [roy@brightline.io](mailto:roy@brightline.io)
+- [Book a time](https://calendar.app.google/fRspVzZgqnoUEiAQA)
+- [LinkedIn](https://www.linkedin.com/in/roymcfarland)
+- [npm](https://www.npmjs.com/~roymcfarland)
+- roy.mcfarland@gmail.com
