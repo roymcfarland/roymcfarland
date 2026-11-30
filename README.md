@@ -21,13 +21,13 @@ Four months in at Fusion, inquiries are up 200%, we reply in one business day in
 | **[Margot](https://margot.tax)** | AI intake assistant and CRM for a law and tax firm, built around the legal advertising rules | TypeScript · Next.js 16 · Postgres (Neon) · Clerk · Resend · OpenRouter | Private · Live at margot.tax |
 | **[Fusion site + The Fine Print](https://fusiontaxlaw.com)** | Bilingual firm website with a research, write, and verify publishing pipeline | TypeScript · Next.js 16 · Supabase · Claude and OpenAI APIs | Private · Live |
 | **[LLM Workbench](https://llmworkbench.io)** | Receipts for AI agents. Every run becomes a signed, replayable record you can inspect, fork, and audit. Five packages on npm and a live demo with no sign-up | TypeScript monorepo · MCP · Vercel AI SDK · React | Public · MIT · [npm](https://www.npmjs.com/org/llm-workbench) |
-| **[CPG Production Scheduler](https://cpgscheduler.com)** | Production planning for consumer goods makers. Runs daily on a manufacturing floor, where it cut weekly planning from about three hours to about fifteen minutes | TypeScript · Next.js | Private |
+| **[CPG Production Scheduler](https://cpgscheduler.com)** | Production planning for consumer goods makers. Runs daily on a manufacturing floor, where it cut weekly planning from about three hours to about fifteen minutes | TypeScript · Next.js 16 · PostgreSQL · MCP | Private |
 | **[Builder & Verifier Agent Handoff](https://worksmithlabs.com)** | A playbook for shipping software with AI agents: one plans, one builds, one reviews before anything merges | Markdown · TypeScript · Python | Public · MIT |
-| **[Atlas](https://jobfinder.guru)** | A job search assistant that learns what you like and scores every opening for you | TypeScript · Next.js · OpenAI API | Private |
+| **[Atlas](https://jobfinder.guru)** | A job search assistant that learns what you like and scores every opening for you | TypeScript · React · Express · tRPC · OpenAI API | Private |
 | **[Atlas Beta Bug Reporter](https://brightlinebugs.com)** | The feedback desk for Atlas, deliberately framework-free | Node.js · Postgres · Vercel Cron · Resend | Public · MIT |
 | **[Workflow Blueprint](https://workflowblueprint.io)** | My task-planning workspace, with a key-protected API my other tools plug into | Next.js · Prisma · Postgres | Public · PolyForm Noncommercial |
 | **[Agentic Daily Digest](https://roymcfarland.news)** | A morning briefing that writes itself from nine news beats | Next.js · Vercel Cron · Resend · Redis | Public · PolyForm Noncommercial |
-| **[recollie](https://www.npmjs.com/package/recollie)** | A tiny, dependency-free library for searching US product recalls. First shipped in 2015, rebuilt in 2026 | Node 18+ · zero dependencies | Public · MIT · npm |
+| **[recollie](https://www.npmjs.com/package/recollie)** | A tiny, dependency-free library for searching US product recalls. First shipped in 2014, rebuilt in 2026 | Node 18+ · zero dependencies | Public · MIT · npm |
 
 The pattern is deliberate. The products built for one firm or one factory stay private. The methods and infrastructure around them are open source.
 
@@ -55,7 +55,7 @@ I've built and exited four companies, four different ways.
 - Founded Flor Americas, a biotech consultancy, grew it across 7 countries, and sold it to private equity.
 - Led the turnaround of Carbon Chemistry, a specialty chemicals business, and its sale to Linde.
 
-I also published my first npm package in 2015. The new AI tools didn't teach me to code. They just made me a lot faster.
+I also published my first npm package in 2014. The new AI tools didn't teach me to code. They just made me a lot faster.
 
 ## Stack
 
