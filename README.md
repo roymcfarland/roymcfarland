@@ -69,7 +69,7 @@ I also published my first npm package in 2014. The new AI tools didn't teach me 
 
 ## Say hello
 
-If you help run a law, tax, or accounting firm and you're curious what AI can really do for a small practice, I love comparing notes.
+If you help run a professional services firm and you're curious what AI can really do for a small practice, I love comparing notes.
 
 - [Book a time](https://calendar.app.google/fRspVzZgqnoUEiAQA)
 - [LinkedIn](https://www.linkedin.com/in/roymcfarland)
