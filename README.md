@@ -6,6 +6,8 @@ I'm Director of Operations at [Fusion Legal & Tax](https://fusiontaxlaw.com), a 
 
 I spent 15 years buying software that was too big for the job. Then the tools got good enough for one person who knows the work to build the right-sized kind. So I do.
 
+Top 0.25% of Vercel deployers in 2026. 9,316 deployments, 20 projects, 238 days shipped.
+
 ## What's running right now
 
 Four months in at Fusion, inquiries are up 200%, we reply in one business day instead of three, and legal-services revenue is up 70%. Three things I built did a lot of that work:
